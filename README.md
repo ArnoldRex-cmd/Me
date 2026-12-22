@@ -96,7 +96,6 @@ I am interested in developing software solutions across different industries, in
 | 🚛 Logistics | Cargo management and tracking systems |
 | 🏢 SMEs | Business automation and management solutions |
 
-Through **Arn_Dev Technologies**, I am interested in turning innovative ideas into practical software products that create value for businesses and communities.
 
 ---
 
