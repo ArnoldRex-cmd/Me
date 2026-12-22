@@ -1,144 +1,100 @@
+ <div align="center">
 
-<div align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=25&duration=2500&pause=900&color=8B5CF6&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Arnold+Rex+%F0%9F%91%8B;Software+Project+Manager;Python+Developer+%F0%9F%90%8D;Software+Engineering+Enthusiast;Exploring+Cybersecurity+%F0%9F%94%90;Building+Solutions+That+Matter." alt="Animated introduction"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=27&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=850&lines=Hey+there!+I'm+Arnold+Rex+%F0%9F%91%8B;Software+Project+Manager+%F0%9F%9A%80;Python+Developer+%F0%9F%90%8D;Software+Engineering+Enthusiast+%F0%9F%92%BB;Cybersecurity+Enthusiast+%F0%9F%94%90;Building+Solutions+That+Matter!" alt="Typing SVG" />
+# Arnold Rex
 
-# 👋 Hi, I'm Arnold Rex
+**Software Project Manager · Python Developer · Cybersecurity Enthusiast**
 
-### Software Project Manager | Python Developer | Software Engineering & Cybersecurity Enthusiast
+*Building practical, secure and scalable digital solutions.*
 
-<p>
-  <img src="https://img.shields.io/badge/Location-Accra%2C%20Ghana-8B5CF6?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Open%20To-Collaboration-06B6D4?style=for-the-badge"/>
-</p>
-
-**Building secure, scalable and impactful digital solutions.**
+[GitHub](https://github.com/ArnoldRex-cmd) · [Email](mailto:arnoldrexarnold@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+### `01 / ABOUT ME`
 
-I'm passionate about technology, software development, project management, and building digital solutions that solve real-world problems.
+I'm passionate about technology, software development and solving real-world problems through digital innovation.
 
-As a technology enthusiast and Software Project Manager, I enjoy bringing ideas to life by coordinating people, processes and technology to deliver meaningful software solutions.
+I combine an interest in software engineering with project planning, team coordination and continuous technical learning.
 
-My interests span software engineering, Python development, cybersecurity and technology-driven innovation.
+- 🚀 Software project planning and coordination.
+- 🐍 Learning Python and backend development.
+- 💻 Exploring software architecture, APIs and databases.
+- 🔐 Developing knowledge in cybersecurity, Linux and networking.
+- 🤝 Open to meaningful software collaborations.
 
-- 💼 **Software Project Management:** Interested in planning, coordinating and managing software development projects from concept to delivery.
-- 🐍 **Python Development:** Currently developing my Python programming skills and exploring backend development.
-- 💻 **Software Engineering:** Interested in application development, system architecture, APIs, databases and problem-solving.
-- 🔐 **Cybersecurity:** Expanding my knowledge of Linux, networking, information security and secure software development.
-- 🤝 **Collaboration:** Open to collaborating with developers, designers and technology enthusiasts on innovative projects.
-- 🚀 **My Goal:** To build practical, scalable, secure and impactful digital solutions that address real-world challenges.
+### `02 / TECH STACK`
 
----
-
-## 🛠️ Technologies & Tools
-
-### Programming & Development
+**Languages & Development**
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://skillicons.dev/icons?i=python,django,react,kotlin" />
 </p>
 
-### Databases & Development Tools
+**Tools & Infrastructure**
 
 <p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,postgres,docker,vscode" />
 </p>
 
-### Cybersecurity & Networking
+**Areas of Interest**
 
-<p>
-<img src="https://img.shields.io/badge/Cybersecurity-8B5CF6?style=for-the-badge&logo=protonvpn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Networking-06B6D4?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/Information%20Security-111827?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
-</p>
+`Software Engineering` · `Cybersecurity` · `Project Management` · `System Design` · `Networking`
 
-### Project Management & Collaboration
+### `03 / WHAT I'M WORKING ON`
 
-- Agile Software Development
-- Project Planning & Coordination
-- Requirements Analysis
-- System Design & Documentation
-- Team Collaboration
-- Software Testing & Quality Assurance
-
----
-
-## 🎯 Current Focus
-
-- 🐍 Improving my Python programming and problem-solving skills.
-- ⚙️ Exploring Django, backend development and REST APIs.
-- 🏗️ Understanding software architecture, system design and database management.
-- 🔐 Developing practical cybersecurity and networking skills.
-- 📋 Improving software project planning, team coordination and delivery.
-- 🌍 Building technology solutions that solve practical business and social problems.
-
----
-
-## 🚀 Projects & Innovation
-
-I am interested in developing software solutions across different industries, including:
-
-| Industry | Project Direction |
+| Area | Focus |
 |---|---|
-| 🏥 Healthcare | Medication management and healthcare applications |
-| 📦 Business | Inventory and enterprise management systems |
-| 🎓 Education | Teacher and education workforce management |
-| 🚛 Logistics | Cargo management and tracking systems |
-| 🏢 SMEs | Business automation and management solutions |
+| Python | Programming and backend development |
+| Software | Architecture, APIs and applications |
+| Cybersecurity | Linux, networking and security fundamentals |
+| Project Management | Agile, planning and team coordination |
 
+### `04 / PROJECTS & INNOVATION`
 
----
+I enjoy exploring technology solutions across different industries.
 
-## 📊 GitHub Statistics
+- 🏥 **MedVio** — Healthcare and medication management technology.
+- 📦 **ArnDex** — Inventory and business management software.
+- 🎓 **Teacher Management** — Education workforce management.
+- 🚛 **Logistics Systems** — Cargo management and tracking solutions.
+
+*Building through Arn_Dev Technologies.*
+
+### `05 / GITHUB ACTIVITY`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ArnoldRex-cmd&show_icons=true&theme=tokyonight&hide_border=true&title_color=8B5CF6&icon_color=06B6D4"/>
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=ArnoldRex-cmd&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnoldRex-cmd&layout=compact&theme=tokyonight&hide_border=true&title_color=8B5CF6"/>
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=ArnoldRex-cmd&theme=transparent&hide_border=true&ring=8B5CF6&fire=06B6D4&currStreakLabel=8B5CF6"/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=ArnoldRex-cmd&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=06B6D4&currStreakLabel=06B6D4"/>
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnoldRex-cmd&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9"/>
 
 </div>
 
----
+### `06 / LET'S CONNECT`
 
-## 🤝 Let's Connect
+Interested in software development, technology innovation or collaboration?
 
-I'm always interested in meeting people, exchanging ideas and collaborating on meaningful technology projects.
-
-Whether it's software development, cybersecurity, project management or innovative digital solutions, let's connect and create something impactful.
+Let's connect and build something meaningful.
 
 <p align="center">
-
 <a href="mailto:arnoldrexarnold@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-8B5CF6?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
-
 <a href="https://github.com/ArnoldRex-cmd">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-161B22?style=flat-square&logo=github&logoColor=white"/>
 </a>
-
 </p>
-
----
 
 <div align="center">
 
-### 💡 Building Technology. Solving Problems. Creating Impact.
-
-**Thanks for visiting my profile!** 👋
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:06B6D4&height=100&section=footer"/>
+
+**BUILD · INNOVATE · SECURE · DELIVER**
 
 </div>
