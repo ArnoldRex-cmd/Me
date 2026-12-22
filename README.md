@@ -3,7 +3,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=27&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=850&lines=Hey+there!+I'm+Arnold+Rex+%F0%9F%91%8B;Software+Project+Manager+%F0%9F%9A%80;Python+Developer+%F0%9F%90%8D;Software+Engineering+Enthusiast+%F0%9F%92%BB;Cybersecurity+Enthusiast+%F0%9F%94%90;Building+Solutions+That+Matter!" alt="Typing SVG" />
 
-
+# 👋 Hi, I'm Arnold Rex
 
 ### Software Project Manager | Python Developer | Software Engineering & Cybersecurity Enthusiast
 
